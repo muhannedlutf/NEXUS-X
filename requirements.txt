@@ -1,0 +1,7 @@
+PySide6>=6.7
+Pillow>=10.0
+numpy>=1.26
+opencv-python>=4.9
+pycryptodome>=3.20
+scapy>=2.5
+customtkinter>=5.2
